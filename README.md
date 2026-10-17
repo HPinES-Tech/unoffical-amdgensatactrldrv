@@ -1,4 +1,4 @@
 # unoffical-amdgensatactrldrv
 Whatisthisisthisisthisisthisisthisisthisisthisisthis?
 
-Project will never complete or complete without real hardware checks.
+The project will either never be completed, or it will be completed without ever undergoing actual hardware testing.
